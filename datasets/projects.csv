@@ -1,0 +1,19 @@
+project_id,customer,project_name,site,stage,status,health,owner,start_date,planned_end,actual_end,progress_pct,delay_reason
+PRJ-001,Aster Mobility,Motor controller 01,Hyderabad,NPI,At Risk,Yellow,Arjun,2026-10-12,2027-01-07,,44,Validation pending
+PRJ-002,Orion Controls,Power module 02,Hyderabad,Production,Delayed,Red,Kiran,2026-10-11,2026-12-20,,33,Supplier lead time
+PRJ-003,Vega Energy,Sensor board 03,Hyderabad,R&D,Completed,Green,Meera,2026-10-10,2026-12-19,2026-12-18,100,
+PRJ-004,Aster Mobility,Control panel 04,Bengaluru,Production,On Track,Green,Arjun,2026-10-09,2027-01-10,,65,
+PRJ-005,Orion Controls,Battery monitor 05,Bengaluru,R&D,On Track,Green,Kiran,2026-10-08,2027-01-11,,61,
+PRJ-006,Vega Energy,Drive assembly 06,Bengaluru,NPI,At Risk,Yellow,Meera,2026-10-07,2027-01-12,,58,Validation pending
+PRJ-007,Aster Mobility,Motor controller 07,Chennai,R&D,Completed,Green,Arjun,2026-10-06,2026-12-15,2026-12-14,100,
+PRJ-008,Orion Controls,Power module 08,Chennai,NPI,On Track,Green,Kiran,2026-10-05,2027-01-14,,47,
+PRJ-009,Vega Energy,Sensor board 09,Chennai,Production,On Track,Green,Meera,2026-10-04,2027-01-15,,43,
+PRJ-010,Aster Mobility,Control panel 10,Hyderabad,NPI,At Risk,Yellow,Arjun,2026-10-03,2027-01-16,,41,Validation pending
+PRJ-011,Orion Controls,Battery monitor 11,Hyderabad,Production,Delayed,Red,Kiran,2026-10-02,2026-12-11,,84,Supplier lead time
+PRJ-012,Vega Energy,Drive assembly 12,Hyderabad,R&D,Completed,Green,Meera,2026-10-01,2026-12-10,2026-12-09,100,
+PRJ-013,Aster Mobility,Motor controller 13,Bengaluru,Production,On Track,Green,Arjun,2026-09-30,2027-01-19,,34,
+PRJ-014,Orion Controls,Power module 14,Bengaluru,R&D,On Track,Green,Kiran,2026-09-29,2027-01-20,,33,
+PRJ-015,Vega Energy,Sensor board 15,Bengaluru,NPI,At Risk,Yellow,Meera,2026-09-28,2027-01-21,,41,Validation pending
+PRJ-016,Aster Mobility,Control panel 16,Chennai,R&D,Completed,Green,Arjun,2026-09-27,2026-12-06,2026-12-05,100,
+PRJ-017,Orion Controls,Battery monitor 17,Chennai,NPI,On Track,Green,Kiran,2026-09-26,2027-01-23,,57,
+PRJ-018,Vega Energy,Drive assembly 18,Chennai,Production,On Track,Green,Meera,2026-09-25,2027-01-24,,59,

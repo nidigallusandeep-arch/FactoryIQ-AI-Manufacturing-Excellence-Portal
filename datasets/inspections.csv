@@ -1,0 +1,73 @@
+inspection_id,work_order_id,project_id,site,station,inspection_date,method,inspected_units,defect_units,defect_mode,status
+INS-0001,WO-0001,PRJ-001,Hyderabad,M-02,2026-12-21,X-ray,115,7,Misalignment,Fail
+INS-0002,WO-0002,PRJ-002,Hyderabad,M-03,2026-12-20,Visual,229,2,Surface damage,Fail
+INS-0003,WO-0003,PRJ-003,Hyderabad,M-04,2026-12-19,AOI,160,1,Open circuit,Fail
+INS-0004,WO-0004,PRJ-004,Bengaluru,M-05,2026-12-18,X-ray,244,2,Solder bridge,Fail
+INS-0005,WO-0005,PRJ-005,Bengaluru,M-06,2026-12-17,Visual,168,1,Misalignment,Fail
+INS-0006,WO-0006,PRJ-006,Bengaluru,M-01,2026-12-16,AOI,104,4,Surface damage,Fail
+INS-0007,WO-0007,PRJ-007,Chennai,M-02,2026-12-15,X-ray,237,9,Open circuit,Fail
+INS-0008,WO-0008,PRJ-008,Chennai,M-03,2026-12-14,Visual,269,16,Solder bridge,Fail
+INS-0009,WO-0009,PRJ-009,Chennai,M-04,2026-12-13,AOI,115,3,Misalignment,Fail
+INS-0010,WO-0010,PRJ-010,Hyderabad,M-05,2026-12-12,X-ray,233,4,Surface damage,Fail
+INS-0011,WO-0011,PRJ-011,Hyderabad,M-06,2026-12-11,Visual,82,5,Open circuit,Fail
+INS-0012,WO-0012,PRJ-012,Hyderabad,M-01,2026-12-10,AOI,170,5,Solder bridge,Fail
+INS-0013,WO-0013,PRJ-013,Bengaluru,M-02,2026-12-09,X-ray,236,7,Misalignment,Fail
+INS-0014,WO-0014,PRJ-014,Bengaluru,M-03,2026-12-22,Visual,180,1,Surface damage,Fail
+INS-0015,WO-0015,PRJ-015,Bengaluru,M-04,2026-12-21,AOI,162,3,Open circuit,Fail
+INS-0016,WO-0016,PRJ-016,Chennai,M-05,2026-12-20,X-ray,118,2,Solder bridge,Fail
+INS-0017,WO-0017,PRJ-017,Chennai,M-06,2026-12-19,Visual,130,3,Misalignment,Fail
+INS-0018,WO-0018,PRJ-018,Chennai,M-01,2026-12-18,AOI,231,2,Surface damage,Fail
+INS-0019,WO-0019,PRJ-001,Hyderabad,M-02,2026-12-17,X-ray,167,4,Open circuit,Fail
+INS-0020,WO-0020,PRJ-002,Hyderabad,M-03,2026-12-16,Visual,211,0,None,Pass
+INS-0021,WO-0021,PRJ-003,Hyderabad,M-04,2026-12-15,AOI,178,10,Misalignment,Fail
+INS-0022,WO-0022,PRJ-004,Bengaluru,M-05,2026-12-14,X-ray,187,4,Surface damage,Fail
+INS-0023,WO-0023,PRJ-005,Bengaluru,M-06,2026-12-13,Visual,283,17,Open circuit,Fail
+INS-0024,WO-0024,PRJ-006,Bengaluru,M-01,2026-12-12,AOI,177,4,Solder bridge,Fail
+INS-0025,WO-0025,PRJ-007,Chennai,M-02,2026-12-11,X-ray,234,11,Misalignment,Fail
+INS-0026,WO-0026,PRJ-008,Chennai,M-03,2026-12-10,Visual,247,8,Surface damage,Fail
+INS-0027,WO-0027,PRJ-009,Chennai,M-04,2026-12-09,AOI,212,4,Open circuit,Fail
+INS-0028,WO-0028,PRJ-010,Hyderabad,M-05,2026-12-22,X-ray,89,5,Solder bridge,Fail
+INS-0029,WO-0029,PRJ-011,Hyderabad,M-06,2026-12-21,Visual,277,1,Misalignment,Fail
+INS-0030,WO-0030,PRJ-012,Hyderabad,M-01,2026-12-20,AOI,277,4,Surface damage,Fail
+INS-0031,WO-0031,PRJ-013,Bengaluru,M-02,2026-12-19,X-ray,230,11,Open circuit,Fail
+INS-0032,WO-0032,PRJ-014,Bengaluru,M-03,2026-12-18,Visual,114,6,Solder bridge,Fail
+INS-0033,WO-0033,PRJ-015,Bengaluru,M-04,2026-12-17,AOI,174,1,Misalignment,Fail
+INS-0034,WO-0034,PRJ-016,Chennai,M-05,2026-12-16,X-ray,149,8,Surface damage,Fail
+INS-0035,WO-0035,PRJ-017,Chennai,M-06,2026-12-15,Visual,224,9,Open circuit,Fail
+INS-0036,WO-0036,PRJ-018,Chennai,M-01,2026-12-14,AOI,120,6,Solder bridge,Fail
+INS-0037,WO-0037,PRJ-001,Hyderabad,M-02,2026-12-13,X-ray,129,4,Misalignment,Fail
+INS-0038,WO-0038,PRJ-002,Hyderabad,M-03,2026-12-12,Visual,118,5,Surface damage,Fail
+INS-0039,WO-0039,PRJ-003,Hyderabad,M-04,2026-12-11,AOI,87,5,Open circuit,Fail
+INS-0040,WO-0040,PRJ-004,Bengaluru,M-05,2026-12-10,X-ray,123,6,Solder bridge,Fail
+INS-0041,WO-0041,PRJ-005,Bengaluru,M-06,2026-12-09,Visual,85,1,Misalignment,Fail
+INS-0042,WO-0042,PRJ-006,Bengaluru,M-01,2026-12-22,AOI,114,6,Surface damage,Fail
+INS-0043,WO-0043,PRJ-007,Chennai,M-02,2026-12-21,X-ray,162,5,Open circuit,Fail
+INS-0044,WO-0044,PRJ-008,Chennai,M-03,2026-12-20,Visual,136,4,Solder bridge,Fail
+INS-0045,WO-0045,PRJ-009,Chennai,M-04,2026-12-19,AOI,228,6,Misalignment,Fail
+INS-0046,WO-0046,PRJ-010,Hyderabad,M-05,2026-12-18,X-ray,165,3,Surface damage,Fail
+INS-0047,WO-0047,PRJ-011,Hyderabad,M-06,2026-12-17,Visual,216,5,Open circuit,Fail
+INS-0048,WO-0048,PRJ-012,Hyderabad,M-01,2026-12-16,AOI,95,1,Solder bridge,Fail
+INS-0049,WO-0049,PRJ-013,Bengaluru,M-02,2026-12-15,X-ray,162,6,Misalignment,Fail
+INS-0050,WO-0050,PRJ-014,Bengaluru,M-03,2026-12-14,Visual,157,1,Surface damage,Fail
+INS-0051,WO-0051,PRJ-015,Bengaluru,M-04,2026-12-13,AOI,120,6,Open circuit,Fail
+INS-0052,WO-0052,PRJ-016,Chennai,M-05,2026-12-12,X-ray,82,0,None,Pass
+INS-0053,WO-0053,PRJ-017,Chennai,M-06,2026-12-11,Visual,137,2,Misalignment,Fail
+INS-0054,WO-0054,PRJ-018,Chennai,M-01,2026-12-10,AOI,154,0,None,Pass
+INS-0055,WO-0055,PRJ-001,Hyderabad,M-02,2026-12-09,X-ray,232,6,Open circuit,Fail
+INS-0056,WO-0056,PRJ-002,Hyderabad,M-03,2026-12-22,Visual,225,6,Solder bridge,Fail
+INS-0057,WO-0057,PRJ-003,Hyderabad,M-04,2026-12-21,AOI,246,3,Misalignment,Fail
+INS-0058,WO-0058,PRJ-004,Bengaluru,M-05,2026-12-20,X-ray,294,6,Surface damage,Fail
+INS-0059,WO-0059,PRJ-005,Bengaluru,M-06,2026-12-19,Visual,83,5,Open circuit,Fail
+INS-0060,WO-0060,PRJ-006,Bengaluru,M-01,2026-12-18,AOI,173,8,Solder bridge,Fail
+INS-0061,WO-0061,PRJ-007,Chennai,M-02,2026-12-17,X-ray,154,5,Misalignment,Fail
+INS-0062,WO-0062,PRJ-008,Chennai,M-03,2026-12-16,Visual,224,10,Surface damage,Fail
+INS-0063,WO-0063,PRJ-009,Chennai,M-04,2026-12-15,AOI,175,5,Open circuit,Fail
+INS-0064,WO-0064,PRJ-010,Hyderabad,M-05,2026-12-14,X-ray,83,4,Solder bridge,Fail
+INS-0065,WO-0065,PRJ-011,Hyderabad,M-06,2026-12-13,Visual,85,2,Misalignment,Fail
+INS-0066,WO-0066,PRJ-012,Hyderabad,M-01,2026-12-12,AOI,146,8,Surface damage,Fail
+INS-0067,WO-0067,PRJ-013,Bengaluru,M-02,2026-12-11,X-ray,175,6,Open circuit,Fail
+INS-0068,WO-0068,PRJ-014,Bengaluru,M-03,2026-12-10,Visual,144,9,Solder bridge,Fail
+INS-0069,WO-0069,PRJ-015,Bengaluru,M-04,2026-12-09,AOI,218,6,Misalignment,Fail
+INS-0070,WO-0070,PRJ-016,Chennai,M-05,2026-12-22,X-ray,220,4,Surface damage,Fail
+INS-0071,WO-0071,PRJ-017,Chennai,M-06,2026-12-21,Visual,123,6,Open circuit,Fail
+INS-0072,WO-0072,PRJ-018,Chennai,M-01,2026-12-20,AOI,100,5,Solder bridge,Fail

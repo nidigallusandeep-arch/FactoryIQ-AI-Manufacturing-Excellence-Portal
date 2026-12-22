@@ -1,0 +1,13 @@
+supplier_id,supplier_name,site,lead_time_days,on_time_pct,incoming_pass_pct
+SUP-001,Sample Supplier 01,Bengaluru,19,90,100
+SUP-002,Sample Supplier 02,Chennai,11,92,97
+SUP-003,Sample Supplier 03,Hyderabad,30,99,92
+SUP-004,Sample Supplier 04,Bengaluru,26,78,94
+SUP-005,Sample Supplier 05,Chennai,21,97,100
+SUP-006,Sample Supplier 06,Hyderabad,24,86,91
+SUP-007,Sample Supplier 07,Bengaluru,29,83,100
+SUP-008,Sample Supplier 08,Chennai,14,83,93
+SUP-009,Sample Supplier 09,Hyderabad,9,76,90
+SUP-010,Sample Supplier 10,Bengaluru,12,91,99
+SUP-011,Sample Supplier 11,Chennai,29,78,97
+SUP-012,Sample Supplier 12,Hyderabad,18,96,99

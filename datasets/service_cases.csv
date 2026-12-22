@@ -1,0 +1,37 @@
+case_id,project_id,customer,serial_number,opened_date,issue,warranty_status,status,repair_action,target_date,resolution_days
+RMA-0001,PRJ-001,Aster Mobility,SN-000001,2026-12-21,Connector damage,Review Required,Diagnosing,Diagnostic test,2026-12-30,
+RMA-0002,PRJ-002,Orion Controls,SN-000002,2026-12-20,Calibration,Expired,Awaiting Approval,Quote sent,2026-12-31,
+RMA-0003,PRJ-003,Vega Energy,SN-000003,2026-12-19,Intermittent fault,Eligible,Resolved,Final test passed,2027-01-01,4
+RMA-0004,PRJ-004,Aster Mobility,SN-000004,2026-12-18,Power failure,Review Required,New,Inspect,2027-01-02,
+RMA-0005,PRJ-005,Orion Controls,SN-000005,2026-12-17,Connector damage,Expired,Diagnosing,Diagnostic test,2027-01-03,
+RMA-0006,PRJ-006,Vega Energy,SN-000006,2026-12-16,Calibration,Eligible,Awaiting Approval,Quote sent,2027-01-04,
+RMA-0007,PRJ-007,Aster Mobility,SN-000007,2026-12-15,Intermittent fault,Review Required,Resolved,Final test passed,2027-01-05,8
+RMA-0008,PRJ-008,Orion Controls,SN-000008,2026-12-14,Power failure,Expired,New,Inspect,2026-12-29,
+RMA-0009,PRJ-009,Vega Energy,SN-000009,2026-12-13,Connector damage,Eligible,Diagnosing,Diagnostic test,2026-12-30,
+RMA-0010,PRJ-010,Aster Mobility,SN-000010,2026-12-12,Calibration,Review Required,Awaiting Approval,Quote sent,2026-12-31,
+RMA-0011,PRJ-011,Orion Controls,SN-000011,2026-12-11,Intermittent fault,Expired,Resolved,Final test passed,2027-01-01,2
+RMA-0012,PRJ-012,Vega Energy,SN-000012,2026-12-10,Power failure,Eligible,New,Inspect,2027-01-02,
+RMA-0013,PRJ-013,Aster Mobility,SN-000013,2026-12-09,Connector damage,Review Required,Diagnosing,Diagnostic test,2027-01-03,
+RMA-0014,PRJ-014,Orion Controls,SN-000014,2026-12-08,Calibration,Expired,Awaiting Approval,Quote sent,2027-01-04,
+RMA-0015,PRJ-015,Vega Energy,SN-000015,2026-12-07,Intermittent fault,Eligible,Resolved,Final test passed,2027-01-05,6
+RMA-0016,PRJ-016,Aster Mobility,SN-000016,2026-12-06,Power failure,Review Required,New,Inspect,2026-12-29,
+RMA-0017,PRJ-017,Orion Controls,SN-000017,2026-12-05,Connector damage,Expired,Diagnosing,Diagnostic test,2026-12-30,
+RMA-0018,PRJ-018,Vega Energy,SN-000018,2026-12-04,Calibration,Eligible,Awaiting Approval,Quote sent,2026-12-31,
+RMA-0019,PRJ-001,Aster Mobility,SN-000019,2026-12-03,Intermittent fault,Review Required,Resolved,Final test passed,2027-01-01,10
+RMA-0020,PRJ-002,Orion Controls,SN-000020,2026-12-02,Power failure,Expired,New,Inspect,2027-01-02,
+RMA-0021,PRJ-003,Vega Energy,SN-000021,2026-12-01,Connector damage,Eligible,Diagnosing,Diagnostic test,2027-01-03,
+RMA-0022,PRJ-004,Aster Mobility,SN-000022,2026-11-30,Calibration,Review Required,Awaiting Approval,Quote sent,2027-01-04,
+RMA-0023,PRJ-005,Orion Controls,SN-000023,2026-11-29,Intermittent fault,Expired,Resolved,Final test passed,2027-01-05,4
+RMA-0024,PRJ-006,Vega Energy,SN-000024,2026-11-28,Power failure,Eligible,New,Inspect,2026-12-29,
+RMA-0025,PRJ-007,Aster Mobility,SN-000025,2026-11-27,Connector damage,Review Required,Diagnosing,Diagnostic test,2026-12-30,
+RMA-0026,PRJ-008,Orion Controls,SN-000026,2026-11-26,Calibration,Expired,Awaiting Approval,Quote sent,2026-12-31,
+RMA-0027,PRJ-009,Vega Energy,SN-000027,2026-11-25,Intermittent fault,Eligible,Resolved,Final test passed,2027-01-01,8
+RMA-0028,PRJ-010,Aster Mobility,SN-000028,2026-11-24,Power failure,Review Required,New,Inspect,2027-01-02,
+RMA-0029,PRJ-011,Orion Controls,SN-000029,2026-11-23,Connector damage,Expired,Diagnosing,Diagnostic test,2027-01-03,
+RMA-0030,PRJ-012,Vega Energy,SN-000030,2026-11-22,Calibration,Eligible,Awaiting Approval,Quote sent,2027-01-04,
+RMA-0031,PRJ-013,Aster Mobility,SN-000031,2026-11-21,Intermittent fault,Review Required,Resolved,Final test passed,2027-01-05,2
+RMA-0032,PRJ-014,Orion Controls,SN-000032,2026-11-20,Power failure,Expired,New,Inspect,2026-12-29,
+RMA-0033,PRJ-015,Vega Energy,SN-000033,2026-11-19,Connector damage,Eligible,Diagnosing,Diagnostic test,2026-12-30,
+RMA-0034,PRJ-016,Aster Mobility,SN-000034,2026-11-18,Calibration,Review Required,Awaiting Approval,Quote sent,2026-12-31,
+RMA-0035,PRJ-017,Orion Controls,SN-000035,2026-11-17,Intermittent fault,Expired,Resolved,Final test passed,2027-01-01,6
+RMA-0036,PRJ-018,Vega Energy,SN-000036,2026-11-16,Power failure,Eligible,New,Inspect,2027-01-02,

@@ -1,0 +1,19 @@
+ncr_id,project_id,inspection_id,site,issue,severity,status,opened_date,due_date,rca_action,effectiveness,capa_id
+NCR-001,PRJ-001,INS-0001,Hyderabad,Misalignment,Medium,Containment,2026-12-21,2026-12-30,Check incoming lot,Verify next three lots,CAPA-001
+NCR-002,PRJ-002,INS-0002,Hyderabad,Surface damage,High,RCA,2026-12-20,2026-12-31,Review operator training,Verify next three lots,CAPA-002
+NCR-003,PRJ-003,INS-0003,Hyderabad,Open circuit,Low,Closed,2026-12-19,2027-01-01,Review setup,Verified,CAPA-003
+NCR-004,PRJ-004,INS-0004,Bengaluru,Solder bridge,Medium,Open,2026-12-18,2027-01-02,Check incoming lot,Verify next three lots,CAPA-004
+NCR-005,PRJ-005,INS-0005,Bengaluru,Misalignment,High,Containment,2026-12-17,2027-01-03,Review operator training,Verify next three lots,CAPA-005
+NCR-006,PRJ-006,INS-0006,Bengaluru,Surface damage,Low,RCA,2026-12-16,2027-01-04,Review setup,Verify next three lots,CAPA-006
+NCR-007,PRJ-007,INS-0007,Chennai,Open circuit,Medium,Closed,2026-12-15,2027-01-05,Check incoming lot,Verified,CAPA-007
+NCR-008,PRJ-008,INS-0008,Chennai,Solder bridge,High,Open,2026-12-14,2027-01-06,Review operator training,Verify next three lots,CAPA-008
+NCR-009,PRJ-009,INS-0009,Chennai,Misalignment,Low,Containment,2026-12-13,2027-01-07,Review setup,Verify next three lots,CAPA-009
+NCR-010,PRJ-010,INS-0010,Hyderabad,Surface damage,Medium,RCA,2026-12-12,2027-01-08,Check incoming lot,Verify next three lots,CAPA-010
+NCR-011,PRJ-011,INS-0011,Hyderabad,Open circuit,High,Closed,2026-12-11,2027-01-09,Review operator training,Verified,CAPA-011
+NCR-012,PRJ-012,INS-0012,Hyderabad,Solder bridge,Low,Open,2026-12-10,2027-01-10,Review setup,Verify next three lots,CAPA-012
+NCR-013,PRJ-013,INS-0013,Bengaluru,Misalignment,Medium,Containment,2026-12-09,2027-01-11,Check incoming lot,Verify next three lots,CAPA-013
+NCR-014,PRJ-014,INS-0014,Bengaluru,Surface damage,High,RCA,2026-12-08,2027-01-12,Review operator training,Verify next three lots,CAPA-014
+NCR-015,PRJ-015,INS-0015,Bengaluru,Open circuit,Low,Closed,2026-12-07,2027-01-13,Review setup,Verified,CAPA-015
+NCR-016,PRJ-016,INS-0016,Chennai,Solder bridge,Medium,Open,2026-12-06,2027-01-14,Check incoming lot,Verify next three lots,CAPA-016
+NCR-017,PRJ-017,INS-0017,Chennai,Misalignment,High,Containment,2026-12-05,2027-01-15,Review operator training,Verify next three lots,CAPA-017
+NCR-018,PRJ-018,INS-0018,Chennai,Surface damage,Low,RCA,2026-12-04,2027-01-16,Review setup,Verify next three lots,CAPA-018

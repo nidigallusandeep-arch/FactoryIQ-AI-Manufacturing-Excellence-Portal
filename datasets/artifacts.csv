@@ -1,0 +1,73 @@
+artifact_id,project_id,artifact_type,title,revision,status,updated_date,description
+PRJ-001-A1,PRJ-001,BOM,Motor controller 01 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-001-A2,PRJ-001,ECO,Motor controller 01 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-001-A3,PRJ-001,Test Plan,Motor controller 01 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-001-A4,PRJ-001,Design Review,Motor controller 01 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-002-A1,PRJ-002,BOM,Power module 02 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-002-A2,PRJ-002,ECO,Power module 02 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-002-A3,PRJ-002,Test Plan,Power module 02 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-002-A4,PRJ-002,Design Review,Power module 02 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-003-A1,PRJ-003,BOM,Sensor board 03 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-003-A2,PRJ-003,ECO,Sensor board 03 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-003-A3,PRJ-003,Test Plan,Sensor board 03 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-003-A4,PRJ-003,Design Review,Sensor board 03 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-004-A1,PRJ-004,BOM,Control panel 04 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-004-A2,PRJ-004,ECO,Control panel 04 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-004-A3,PRJ-004,Test Plan,Control panel 04 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-004-A4,PRJ-004,Design Review,Control panel 04 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-005-A1,PRJ-005,BOM,Battery monitor 05 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-005-A2,PRJ-005,ECO,Battery monitor 05 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-005-A3,PRJ-005,Test Plan,Battery monitor 05 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-005-A4,PRJ-005,Design Review,Battery monitor 05 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-006-A1,PRJ-006,BOM,Drive assembly 06 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-006-A2,PRJ-006,ECO,Drive assembly 06 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-006-A3,PRJ-006,Test Plan,Drive assembly 06 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-006-A4,PRJ-006,Design Review,Drive assembly 06 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-007-A1,PRJ-007,BOM,Motor controller 07 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-007-A2,PRJ-007,ECO,Motor controller 07 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-007-A3,PRJ-007,Test Plan,Motor controller 07 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-007-A4,PRJ-007,Design Review,Motor controller 07 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-008-A1,PRJ-008,BOM,Power module 08 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-008-A2,PRJ-008,ECO,Power module 08 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-008-A3,PRJ-008,Test Plan,Power module 08 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-008-A4,PRJ-008,Design Review,Power module 08 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-009-A1,PRJ-009,BOM,Sensor board 09 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-009-A2,PRJ-009,ECO,Sensor board 09 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-009-A3,PRJ-009,Test Plan,Sensor board 09 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-009-A4,PRJ-009,Design Review,Sensor board 09 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-010-A1,PRJ-010,BOM,Control panel 10 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-010-A2,PRJ-010,ECO,Control panel 10 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-010-A3,PRJ-010,Test Plan,Control panel 10 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-010-A4,PRJ-010,Design Review,Control panel 10 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-011-A1,PRJ-011,BOM,Battery monitor 11 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-011-A2,PRJ-011,ECO,Battery monitor 11 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-011-A3,PRJ-011,Test Plan,Battery monitor 11 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-011-A4,PRJ-011,Design Review,Battery monitor 11 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-012-A1,PRJ-012,BOM,Drive assembly 12 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-012-A2,PRJ-012,ECO,Drive assembly 12 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-012-A3,PRJ-012,Test Plan,Drive assembly 12 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-012-A4,PRJ-012,Design Review,Drive assembly 12 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-013-A1,PRJ-013,BOM,Motor controller 13 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-013-A2,PRJ-013,ECO,Motor controller 13 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-013-A3,PRJ-013,Test Plan,Motor controller 13 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-013-A4,PRJ-013,Design Review,Motor controller 13 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-014-A1,PRJ-014,BOM,Power module 14 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-014-A2,PRJ-014,ECO,Power module 14 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-014-A3,PRJ-014,Test Plan,Power module 14 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-014-A4,PRJ-014,Design Review,Power module 14 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-015-A1,PRJ-015,BOM,Sensor board 15 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-015-A2,PRJ-015,ECO,Sensor board 15 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-015-A3,PRJ-015,Test Plan,Sensor board 15 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-015-A4,PRJ-015,Design Review,Sensor board 15 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-016-A1,PRJ-016,BOM,Control panel 16 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-016-A2,PRJ-016,ECO,Control panel 16 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-016-A3,PRJ-016,Test Plan,Control panel 16 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-016-A4,PRJ-016,Design Review,Control panel 16 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-017-A1,PRJ-017,BOM,Battery monitor 17 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-017-A2,PRJ-017,ECO,Battery monitor 17 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-017-A3,PRJ-017,Test Plan,Battery monitor 17 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-017-A4,PRJ-017,Design Review,Battery monitor 17 Design Review,R1,In Review,2026-12-10,Public demo metadata only
+PRJ-018-A1,PRJ-018,BOM,Drive assembly 18 BOM,R2,Released,2026-12-19,Public demo metadata only
+PRJ-018-A2,PRJ-018,ECO,Drive assembly 18 ECO,R1,In Review,2026-12-16,Public demo metadata only
+PRJ-018-A3,PRJ-018,Test Plan,Drive assembly 18 Test Plan,R2,Released,2026-12-13,Public demo metadata only
+PRJ-018-A4,PRJ-018,Design Review,Drive assembly 18 Design Review,R1,In Review,2026-12-10,Public demo metadata only
