@@ -1,161 +1,306 @@
-# FactoryIQ AI - Manufacturing Excellence Portal
+# 🏭 FactoryIQ AI – Manufacturing Excellence Portal
 
-**Developed by Nidigallu Sandeep | Exam prototype**
+An LLM-powered manufacturing analytics and knowledge assistant built using **Generative AI, Retrieval-Augmented Generation (RAG), SQL, LangChain, and Streamlit**.
 
-FactoryIQ brings program tracking, manufacturing analytics, quality, supply chain, after-sales and a document assistant into one Streamlit portal. All included records and policies are deliberately fictional. They do not represent Nexgile or any real company. The data snapshot date is 22 December 2026. No live factory connections are required.
+## 🚀 Live Demo
 
-## 1. Run on your Mac (VS Code + Terminal)
+**[Launch FactoryIQ AI – Live Streamlit Application](YOUR_STREAMLIT_APP_URL)**
 
-1. Extract the ZIP, then open its `FactoryIQ_AI` folder in VS Code. Open **Terminal > New Terminal**.
-2. Use Python 3.11 or 3.12 for broad package compatibility. Verify `python3 --version`.
-3. In the project folder:
+Explore manufacturing dashboards, project tracking, production analytics, inventory management, quality control, supply chain visibility, and the AI-powered knowledge assistant.
+
+---
+
+## 📌 Project Overview
+
+FactoryIQ AI is a Generative AI-based manufacturing excellence portal that centralizes manufacturing operations and knowledge in a single application.
+
+It combines **Retrieval-Augmented Generation (RAG)** for document-based question answering with **SQL** for structured manufacturing data analysis.
+
+When configured, a Large Language Model (LLM) generates user-friendly responses grounded in retrieved documents and database results.
+
+## 🎯 Problem Statement
+
+Manufacturing companies often maintain operational information across multiple systems, spreadsheets, and documents.
+
+Employees spend significant time manually searching for information, analyzing records, tracking production, and preparing reports.
+
+FactoryIQ AI addresses these challenges by providing a centralized intelligent portal that simplifies information access, supports operational analysis, and reduces repetitive manual work.
+
+## ✨ Key Features
+
+| Module | Capabilities |
+|---|---|
+| Manufacturing Overview | Project health, production output, yield indicators, quality events, and inventory KPIs |
+| Program Tracking | Project statuses, milestones, work orders, and engineering artifacts |
+| Production | Site-wise production performance, output targets, capacity utilization, and machine defects |
+| Quality & Compliance | Inspection records, NCR/CAPA tracking, defect trends, and certification expiry |
+| Supply Chain | Inventory availability, low-stock alerts, suppliers, purchase orders, and shipment exceptions |
+| After-Sales | RMA cases, repair status, warranty indicators, and spare-part availability |
+| Documents | Manufacturing knowledge library with searchable PDF documents |
+| Risk & Reports | Rule-based risk indicators and downloadable CSV reports |
+| AI Assistant | Document Q&A, SQL queries, source references, and optional Groq-powered answers |
+
+## 🧠 System Architecture
+
+```mermaid
+flowchart TD
+    A[User] --> B[Streamlit Portal]
+    B --> C{Question Router}
+
+    C -->|Document Question| D[PDF Knowledge Base]
+    D --> E[Text Extraction and Chunking]
+    E --> F[TF-IDF / Hugging Face Embeddings]
+    F --> G[FAISS Vector Search]
+
+    C -->|Data Question| H[SQL Query Generation]
+    H --> I[Read-only SQLite Database]
+    I --> J[Query Results]
+
+    G --> K[Groq LLM]
+    J --> K
+
+    G --> L[Offline Retrieval]
+    J --> M[Offline SQL Results]
+
+    K --> N[Evidence-Based Answer]
+    L --> N
+    M --> N
+```
+
+## ⚙️ How It Works
+
+1. **Data Preparation:** Manufacturing information is stored in synthetic CSV datasets and PDF knowledge documents.
+2. **Document Processing:** PDF documents are extracted and divided into smaller text chunks.
+3. **Document Retrieval:** TF-IDF supports offline keyword retrieval, while optional Hugging Face embeddings and FAISS enable semantic search.
+4. **Query Routing:** The AI assistant identifies whether a question requires document retrieval or structured SQL analysis.
+5. **SQL Analytics:** CSV datasets are loaded into SQLite, and read-only SQL queries retrieve relevant manufacturing information.
+6. **LLM Integration:** LangChain connects retrieved evidence with the Groq LLM to generate contextual answers.
+7. **Response Generation:** Streamlit displays answers, source references, SQL results, dashboards, and downloadable reports.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Application development |
+| Streamlit | Interactive web application |
+| Generative AI | Intelligent question answering |
+| RAG | Document-based knowledge retrieval |
+| LangChain | LLM integration and text processing |
+| Groq API | LLM-powered responses |
+| Hugging Face | Semantic text embeddings |
+| FAISS | Vector similarity search |
+| SQLite | Structured database queries |
+| Pandas | Data processing and analysis |
+| Scikit-learn | TF-IDF document retrieval |
+| PyPDF | PDF text extraction |
+
+## 📂 Dataset Information
+
+The project includes:
+
+- **13 synthetic CSV datasets**
+- **543 sample records**
+- **12 fictional PDF knowledge documents**
+
+The datasets cover:
+
+- Project management
+- Work orders
+- Production operations
+- Quality management
+- Inventory management
+- Suppliers and procurement
+- Logistics and shipments
+- After-sales service
+- Manufacturing policies
+
+**Note:** All datasets and policies are fictional and intended for educational and demonstration purposes only.
+
+## 📁 Project Structure
+
+```text
+FactoryIQ_AI/
+│
+├── app.py
+├── assistant.py
+├── database.py
+├── rag_pipeline.py
+├── sql_pipeline.py
+├── llm.py
+├── generate_demo_data.py
+│
+├── datasets/
+├── documents/
+├── tests/
+│
+├── .streamlit/
+├── .env.example
+├── .gitignore
+├── requirements.txt
+├── requirements-semantic.txt
+└── README.md
+```
+
+## 🚀 Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/nidigallusandeep-arch/FactoryIQ-AI-Manufacturing-Excellence-Portal.git
+
+cd FactoryIQ-AI-Manufacturing-Excellence-Portal
+```
+
+### 2. Create a Virtual Environment
+
+Python 3.11 or 3.12 is recommended.
 
 ```bash
 python3 -m venv myenv
-source myenv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
 ```
 
-Open the local URL shown in Terminal (usually http://localhost:8501). Press Ctrl+C in Terminal to stop. On future runs, only activate the environment and run Streamlit.
+Activate the environment:
 
-**You can explore the entire dashboard and offline AI Assistant without an API key.** Select **Keyword (offline)**, leave Groq disabled and choose Auto, Documents or Records / SQL. Offline mode is not LLM generation: it uses TF-IDF document retrieval and a limited set of SQL templates.
+**macOS/Linux**
 
-### Enable the LLM (Groq + LangChain)
+```bash
+source myenv/bin/activate
+```
 
-1. Create a Groq API key in your own Groq account: https://console.groq.com/keys
-2. Copy the example and edit the new `.env` file with VS Code:
+**Windows**
+
+```bash
+myenv\Scripts\activate
+```
+
+### 3. Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 4. Configure Groq API (Optional)
+
+Create your API key using the [Groq Console](https://console.groq.com/).
+
+Create a `.env` file:
 
 ```bash
 cp .env.example .env
 ```
 
+Add your API credentials:
+
 ```env
-GROQ_API_KEY=your_actual_key
+GROQ_API_KEY=your_actual_groq_api_key
 GROQ_MODEL=llama-3.1-8b-instant
 ```
 
-The model ID is a configurable example, not a guarantee of availability. If rejected, select a chat model currently enabled in your Groq account. Never share your key or commit .env to GitHub. Restart Streamlit after editing .env, then open AI Assistant and check **Enable Groq LLM**. Internet and valid API credentials are required. Questions, retrieved passages and/or scoped SQL results are sent to Groq. Do not enter confidential production data.
+Use a model ID currently supported by your Groq account.
 
-### Optional semantic RAG (Hugging Face + FAISS)
+**Important:** Never upload your `.env` file or API key to GitHub.
+
+### 5. Install Optional Semantic Retrieval Dependencies
 
 ```bash
 python -m pip install -r requirements-semantic.txt
 ```
 
-Restart Streamlit and select **Semantic (HF + FAISS)** under AI Assistant. The first document question downloads all-MiniLM-L6-v2 and builds a local in-memory FAISS index; this can take a few minutes and requires internet and compatible local wheels. Later questions reuse the cached index. If installation or download fails, switch back to Keyword (offline). Groq and semantic retrieval can be enabled independently.
+### 6. Run the Application
 
-## 2. Architecture
-
-```mermaid
-flowchart TD
-    U[User] --> UI[Streamlit portal]
-    UI --> R[Auto route or explicit selection]
-    R --> D[Document questions]
-    R --> S[Record questions]
-    D --> P[PDF loader and chunking]
-    P --> V[TF-IDF or Hugging Face + FAISS]
-    V --> C[Retrieved passages and source labels]
-    S --> Q[Offline template or Groq SQL generation]
-    Q --> B[Scoped in-memory SQLite with read-only guard]
-    B --> T[Query result rows]
-    C --> L[Groq LLM when enabled]
-    T --> L
-    L --> A[Answer, source labels or SQL and result table]
-    C --> O[Offline passages]
-    T --> O2[Offline result table]
+```bash
+python -m streamlit run app.py
 ```
 
-- **Documents:** PDF text extraction, chunking, retrieval, contextual prompt, generated answer with source references when Groq is enabled.
-- **Records:** role-scoped CSV snapshot is loaded into SQLite. Groq can generate a single SQL statement; the app rejects non-SELECT queries, dangerous SQL operations and unknown functions. It displays SQL and result rows for verification. Without Groq, common questions match predefined queries.
-- **Dashboard:** Pandas aggregates the same dataset used by SQL. Totals and percentages are calculated rather than hardcoded.
+Open the local application:
 
-## 3. Modules
-
-| Screen | Implemented |
-|---|---|
-| Overview | Project health, output vs plan, yield proxy, open quality events, low-stock lots, service KPIs and rule-based alerts |
-| Program Tracking | Portfolio, stages, owners, health, milestones, dependencies, overdue flags, work orders, BOM/ECO/test artifact metadata |
-| Production | Site filter, output, plan attainment, yield proxy, capacity, defect counts, shift/work-order records |
-| Quality & Compliance | Inspection methods and defect mode chart, NCR/CAPA status, certification expiry dates |
-| Supply Chain | Inventory, stock allocations, minimum thresholds, PO tracking, suppliers, shipment exceptions, part lifecycle |
-| After-Sales | RMA, warranty status, repair history summaries, resolution days, spare stock |
-| Documents | 12 synthetic PDF knowledge documents, searchable names, PDF downloads, engineering metadata |
-| Risk & Reports | Transparent rule flags, CSV downloads, scoped multi-report ZIP export |
-| AI Assistant | Auto/manual routing, keyword or semantic retrieval, optional Groq, source labels, generated SQL and result table |
-
-Role previews select internal operations or a particular customer. Customer scope filters projects and linked records, excludes global supplier and certification records, and resets conversation history on scope change. The selector is **not secure authentication**.
-
-## 4. Dataset dictionary
-
-| CSV | Keys and contents |
-|---|---|
-| projects | project_id, customer, site, stage, status, planned and actual dates |
-| milestones | milestone_id, project_id, planned date, actual date, dependency |
-| work_orders | work_order_id, project_id, site, machine, shift, target, output, WIP, cycle |
-| production | record_id, work_order_id, project_id; target, output, defects, rework, capacity |
-| inspections | inspection_id, work_order_id, project_id; AOI/X-ray/visual; defect counts |
-| quality_events | ncr_id, capa_id, inspection_id, project_id; severity, status, RCA |
-| certifications | cert_id, site, standard, issue, expiry, renewal status |
-| suppliers | supplier_id; delivery lead time and scorecard |
-| inventory | lot_id, part_id, project_id; stock, allocated, available, min/max, lifecycle |
-| purchase_orders | po_id, supplier_id, project_id; ordered/received, due date, status |
-| shipments | shipment_id, project_id, po_id; ETA, exception, sample tracking code |
-| service_cases | case_id, project_id, customer, warranty, repair status, target, resolution |
-| artifacts | artifact_id, project_id; type, revision and release status |
-
-The 12 PDFs cover portal roles, program tracking, production, quality, NCR/CAPA, certification, suppliers, inventory/EOL, logistics, service/warranty, engineering document control, and integrations. They are generated reference material, not authentic policies or certificates. The data generator is included; use `python generate_demo_data.py` to regenerate the synthetic snapshot (overwrites its CSV/PDF files).
-
-## 5. Exam demonstration (5 minutes)
-
-1. Open Overview and explain plan attainment/weighted yield.
-2. Go to Program Tracking and review delayed projects and blocked milestones.
-3. Open Supply Chain and select Low stock only.
-4. Open AI Assistant, select Documents, enable Groq if configured and ask: **What is the warranty period?** Show retrieved PDF source. Illustrative answer: 12 months, subject to contract/eligibility.
-5. Select Records / SQL and ask **How many projects are there?** In internal preview the answer is 18. Show SQL and result.
-6. Ask **Which projects are delayed?** or **Which machine has the highest defects?** Show the evidence.
-7. Change to Customer preview and run the same project count. It should be 6 for any of the three sample customers.
-8. Export a CSV report and explain that data are fictional.
-
-More questions: What is NCR and CAPA? What is EOL? Which lots have low stock? Show defect modes. What is today's production output? Which shipments have an exception? What is yield by site? Show open RMA cases.
-
-## 6. Project structure
-
-```
-FactoryIQ_AI/
-  app.py                     Streamlit app
-  assistant.py               Auto routing
-  database.py                Scoped SQLite, CSV loading
-  rag_pipeline.py             PDF retrieval
-  sql_pipeline.py             SQL generation and offline templates
-  llm.py                      Groq integration
-  generate_demo_data.py       Reproducible synthetic data
-  documents/                  12 PDFs
-  datasets/                   13 CSVs
-  tests/test_factoryiq.py      Unit tests
-  requirements.txt            Core install
-  requirements-semantic.txt   Optional semantic retrieval
-  .env.example                API configuration template
-  .gitignore
-  .streamlit/config.toml
-  EXAM_GUIDE.md
+```text
+http://localhost:8501
 ```
 
-## 7. Tests
+## 💬 Sample Questions for AI Assistant
 
-Inside the activated environment:
+Try asking:
+
+- How many projects are there?
+- Which projects are delayed?
+- Which milestones are overdue?
+- Which machine has the highest defects?
+- What is today's production output?
+- Which inventory lots have low stock?
+- What is NCR and CAPA?
+- What is the warranty period?
+- Which shipments have delivery exceptions?
+
+## 🧪 Testing
+
+Run the unit tests:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-Tests address CSV consistency, scope, SQL guards, offline retrieval and SQL, routing, and mock LLM integration. Mock tests do not call Groq. Try real LLM questions yourself with your own key before the examination. Real Groq output can be inaccurate, and retrieval may miss relevant information.
+Run the Streamlit smoke test:
 
-## 8. Deployment (optional)
+```bash
+python tests/smoke_app.py
+```
 
-For an online demo, create your own GitHub repository, commit project files (not .env or virtual environment), push, and deploy this repository through Streamlit Community Cloud using app.py as the entry point. Set GROQ_API_KEY and GROQ_MODEL as app secrets in the deployment settings. Enable semantic mode only if the deployment installs the optional dependencies. Do not make this fictional demo available as a real company system.
+The original local prototype passed seven core unit tests and a Streamlit smoke test covering all nine screens.
 
-## 9. Prototype boundary
+Groq integration was tested with mock responses. Live API integration and optional semantic retrieval require separate verification with valid credentials and installed dependencies.
 
-Not implemented: authenticated access or enterprise permissions, real-time ERP/MES/PLM/QMS/WMS connections, write-back workflows, full Gantt/critical-path computation, CAD viewing, live courier tracking, real certification evidence, validated SPC/Cp/Cpk, actual predictive ML, uploads/approval queues, scheduled notification delivery, or scheduled/shareable exports. Risk flags are simple conditions. CSV downloads and demo role filtering are implemented; Excel/PDF operational reports and live collaboration are future work. SQLite is rebuilt in memory from the CSVs for each query; no persistent transactional database is included. Use generated SQL and sources to check answers, and never use this demo for safety-critical manufacturing decisions.
+## ☁️ Deployment
+
+The application is designed for deployment using **Streamlit Community Cloud**.
+
+Deployment steps:
+
+1. Push the project to GitHub.
+2. Open [Streamlit Community Cloud](https://share.streamlit.io/).
+3. Connect your GitHub repository.
+4. Select `app.py` as the main application file.
+5. Add `GROQ_API_KEY` and `GROQ_MODEL` under Streamlit Secrets.
+6. Deploy the application.
+
+If semantic retrieval is required, ensure the optional dependencies are included in the deployment requirements.
+
+## ⚠️ Limitations
+
+- Uses synthetic manufacturing data instead of real-time factory connections.
+- Role previews do not implement secure authentication.
+- Risk alerts are rule-based rather than trained predictive models.
+- LLM-generated answers may contain inaccuracies and should be verified against source documents.
+- ERP, MES, PLM, QMS, and logistics integrations are not implemented.
+
+## 🔮 Future Enhancements
+
+- Real-time ERP, MES, and QMS integrations.
+- Secure authentication and role-based access control.
+- Machine learning for defect prediction and delivery-delay risk.
+- Automated alerts and scheduled reports.
+- Advanced RAG evaluation and optimization.
+- Multilingual manufacturing knowledge assistant.
+- Real-time manufacturing data visualization.
+
+## 👨‍💻 Developer
+
+**Nidigallu Sandeep**
+
+- GitHub: [nidigallusandeep-arch](https://github.com/nidigallusandeep-arch)
+- LinkedIn: [sandeepnidagallu](https://www.linkedin.com/in/sandeepnidagallu/)
+
+---
+
+## ⭐ Project Highlights
+
+- Generative AI and LLM integration
+- Retrieval-Augmented Generation (RAG)
+- SQL-based manufacturing analytics
+- Document-based question answering
+- Interactive Streamlit dashboards
+- Evidence-based AI responses
+
+**FactoryIQ AI** is an educational prototype demonstrating how Generative AI, RAG, SQL, and manufacturing analytics can work together to build an intelligent manufacturing excellence portal.
+
+If you find this project interesting, consider giving the repository a ⭐ on GitHub!
